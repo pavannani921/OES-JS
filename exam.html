@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Examination</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="exam-container">
+
+    <div class="exam-header">
+
+        <div>
+            <h2>Online Examination</h2>
+            <p id="studentName"></p>
+        </div>
+
+        <div class="timer-box">
+            Time Left:
+            <span id="timer">30:00</span>
+        </div>
+
+    </div>
+
+    <div class="question-info">
+        Question <span id="questionNumber">1</span>
+        of
+        <span id="totalQuestions">10</span>
+    </div>
+
+    <div class="card question-card">
+
+        <h2 id="questionText"></h2>
+
+        <div id="options"></div>
+
+    </div>
+
+    <div class="navigation">
+
+        <button id="previousBtn" onclick="previousQuestion()">
+            Previous
+        </button>
+
+        <button id="nextBtn" onclick="nextQuestion()">
+            Next
+        </button>
+
+        <button class="submit-btn" onclick="manualSubmit()">
+            Submit Exam
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

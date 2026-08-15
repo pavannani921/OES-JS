@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Result</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card result-card">
+
+        <h1>Exam Result</h1>
+
+        <div class="score-box">
+            <h2 id="score"></h2>
+            <p id="percentage"></p>
+        </div>
+
+        <div class="result-details">
+
+            <p>
+                <strong>Student:</strong>
+                <span id="resultStudent"></span>
+            </p>
+
+            <p>
+                <strong>Time Taken:</strong>
+                <span id="timeTaken"></span>
+            </p>
+
+            <p>
+                <strong>Correct Answers:</strong>
+                <span id="correctCount"></span>
+            </p>
+
+            <p>
+                <strong>Incorrect Answers:</strong>
+                <span id="incorrectCount"></span>
+            </p>
+
+            <p>
+                <strong>Unanswered:</strong>
+                <span id="unansweredCount"></span>
+            </p>
+
+        </div>
+
+        <h2>Answer Breakdown</h2>
+
+        <div id="breakdown"></div>
+
+        <button onclick="logout()">Logout</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
